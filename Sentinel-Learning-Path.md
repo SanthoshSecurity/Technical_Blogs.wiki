@@ -14,7 +14,7 @@
 
 **Discover and manage Microsoft Sentinel out-of-the-box content** - https://learn.microsoft.com/en-us/azure/sentinel/sentinel-solutions-deploy?tabs=defender-portal
 
-# ### ## Data Collection:
+### Data Collection:
 
 **Microsoft Sentinel data connectors** - https://learn.microsoft.com/en-us/azure/sentinel/connect-data-sources?tabs=defender-portal
 
@@ -23,6 +23,11 @@
 **Ingest Microsoft Defender for Cloud incidents with Microsoft Defender XDR integration** - https://learn.microsoft.com/en-us/azure/sentinel/ingest-defender-for-cloud-incidents
 
 **Threat intelligence in Microsoft Sentinel** - https://learn.microsoft.com/en-us/azure/sentinel/understand-threat-intelligence
+
+
+### Threat Detection:
+
+**Threat detection in Microsoft Sentinel** - https://learn.microsoft.com/en-us/azure/sentinel/threat-detection
 
 
 
