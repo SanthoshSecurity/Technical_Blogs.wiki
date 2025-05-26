@@ -1,4 +1,8 @@
-## # Below content will help those who wants to learn Sentinel from scratch
+### _## # Below content will help those who wants to learn Sentinel from scratch_
+
+
+
+
 
 **Sentinel Introduction** - https://learn.microsoft.com/en-us/azure/sentinel/overview?tabs=defender-portal
 
@@ -8,6 +12,17 @@
 
 **Onboard Microsoft Sentinel** - https://learn.microsoft.com/en-us/azure/sentinel/quickstart-onboard?tabs=defender-portal#enable
 
+**Discover and manage Microsoft Sentinel out-of-the-box content** - https://learn.microsoft.com/en-us/azure/sentinel/sentinel-solutions-deploy?tabs=defender-portal
+
+# ### ## Data Collection:
+
+**Microsoft Sentinel data connectors** - https://learn.microsoft.com/en-us/azure/sentinel/connect-data-sources?tabs=defender-portal
+
+**Microsoft Defender XDR integration with Microsoft Sentinel** - https://learn.microsoft.com/en-us/azure/sentinel/microsoft-365-defender-sentinel-integration?tabs=defender-portal
+
+**Ingest Microsoft Defender for Cloud incidents with Microsoft Defender XDR integration** - https://learn.microsoft.com/en-us/azure/sentinel/ingest-defender-for-cloud-incidents
+
+**Threat intelligence in Microsoft Sentinel** - https://learn.microsoft.com/en-us/azure/sentinel/understand-threat-intelligence
 
 
 
